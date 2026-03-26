@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LazyLoading")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+063486afabe3cafb41120d04773d61ffb6a113e1")]
 [assembly: System.Reflection.AssemblyProductAttribute("LazyLoading")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LazyLoading")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
